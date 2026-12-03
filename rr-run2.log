@@ -1,0 +1,36 @@
+Kandidat: {'E1': '🫠', 'E2': '💸', 'E3': '🪫', 'E4': '🕳️', 'E5': '🩸', 'E7': '🥲'}
+SKIP E1 vs E2 (sudah ada)
+SKIP E1 vs E3 (sudah ada)
+DUEL E1 🫠 vs E4 🕳️ ...
+  -> calls=[{'winner': 'A', 'margin': 4.0, 'criterion': 'k2'}, {'winner': 'A', 'margin': 3.0, 'criterion': 'k2'}] overall={'winner': 'A', 'avg_margin': 3.5}
+SKIP E1 vs E5 (sudah ada)
+SKIP E1 vs E7 (sudah ada)
+SKIP E2 vs E3 (sudah ada)
+SKIP E2 vs E4 (sudah ada)
+SKIP E2 vs E5 (sudah ada)
+SKIP E2 vs E7 (sudah ada)
+SKIP E3 vs E4 (sudah ada)
+SKIP E3 vs E5 (sudah ada)
+SKIP E3 vs E7 (sudah ada)
+DUEL E4 🕳️ vs E5 🩸 ...
+  -> calls=[{'winner': 'B', 'margin': 3.0, 'criterion': 'k1'}, {'winner': 'B', 'margin': 3.0, 'criterion': 'k2'}] overall={'winner': 'B', 'avg_margin': -3.0}
+DUEL E4 🕳️ vs E7 🥲 ...
+Kandidat: {'E1': '🫠', 'E2': '💸', 'E3': '🪫', 'E4': '🕳️', 'E5': '🩸', 'E7': '🥲'}
+SKIP E1 vs E2 (sudah ada)
+SKIP E1 vs E3 (sudah ada)
+SKIP E1 vs E4 (sudah ada)
+SKIP E1 vs E5 (sudah ada)
+SKIP E1 vs E7 (sudah ada)
+SKIP E2 vs E3 (sudah ada)
+SKIP E2 vs E4 (sudah ada)
+SKIP E2 vs E5 (sudah ada)
+SKIP E2 vs E7 (sudah ada)
+SKIP E3 vs E4 (sudah ada)
+SKIP E3 vs E5 (sudah ada)
+SKIP E3 vs E7 (sudah ada)
+SKIP E4 vs E5 (sudah ada)
+DUEL E4 🕳️ vs E7 🥲 ...
+  -> calls=[{'winner': 'A', 'margin': 3.0, 'criterion': 'k1'}, {'winner': 'A', 'margin': 3.0, 'criterion': 'k1'}] overall={'winner': 'A', 'avg_margin': 3.0}
+DUEL E5 🩸 vs E7 🥲 ...
+  -> calls=[{'winner': 'A', 'margin': 2.0, 'criterion': 'k1'}, {'winner': 'A', 'margin': 4.0, 'criterion': 'k1'}] overall={'winner': 'A', 'avg_margin': 3.0}
+SELESAI. Hasil di /home/hatch/workspace/makefun/one-emoji-wallet/rr-results.jsonl
